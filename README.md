@@ -4,12 +4,12 @@
 [![rank](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/iskananik92-hub/3-ingredient-recipe/rank.svg)](https://make.fun/c/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
 [![reward](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/iskananik92-hub/3-ingredient-recipe/reward.svg)](https://make.fun/c/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
 
-Sear 400g mushrooms untouched 5 minutes until mahogany-brown, deglaze with 100ml cream and 1 tsp soy sauce — dark, glossy, like bourguignon without the beef.
+Cut 1 cabbage into 2cm wedges, char dry 6 minutes a side, baste in 50g miso butter, rest 2 minutes — blackened edges, silky centre, steakhouse cabbage.
 
-## Run
+## How to run
 
 ```sh
 MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
 ```
 
-Writes the entry line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (defaults to `/output/entry.txt`).
+This writes the one-line entry to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) and logs the line with its character count.
